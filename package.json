@@ -1,0 +1,28 @@
+{
+  "type": "module",
+  "name": "recursion-fibonacci-and-merge-sort-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "fibonacci.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hambonzo/Recursion-Fibonacci-and-Merge-Sort-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hambonzo/Recursion-Fibonacci-and-Merge-Sort-/issues"
+  },
+  "homepage": "https://github.com/Hambonzo/Recursion-Fibonacci-and-Merge-Sort-#readme",
+  "dependencies": {
+    "jest": "^30.3.0"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.2",
+    "babel-jest": "^30.3.0"
+  }
+}
